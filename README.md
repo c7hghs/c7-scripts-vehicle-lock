@@ -25,8 +25,10 @@ No framework or database is needed.
 | Works from anywhere | Lock and unlock from any distance, like a phone app. Server owners can set a limit. |
 | Lets you in | Press <kbd>F</kbd> at your own locked vehicle. It unlocks and you get in. |
 | Locks by itself | Get out, walk away, and it locks. It waits while someone else is driving. |
-| Shared keys | Give a friend a key so they can lock, unlock and get in. |
+| Shared keys | Give a friend a key so they can lock, unlock and get in with <kbd>F</kbd>. They can't remove your lock or give out more keys. |
 | ox_target options | Add Lock and Remove Lock on the driver's door, Give Key and Take Key on players. Optional. |
+| Lights, doors and key fob | The lights flash, your character presses a key fob, and open doors close when it locks. Each one can be turned off. |
+| One vehicle or more | Each player can have one vehicle at a time. Server owners can allow more. |
 | Survives crashes and restarts | If a player crashes, their lock waits 5 minutes for them. Restarting the script doesn't lose any locks. Restarting the whole server clears them. |
 | Checked on the server | Players can't lock, unlock or claim a vehicle that isn't theirs. |
 
@@ -78,7 +80,7 @@ Press <kbd>U</kbd> in the driver's seat to make the vehicle yours and lock it. P
 
 ## Settings
 
-Everything is in `shared/config.lua`, with a note beside each setting. The [config page](https://docs.c7scripts.co.uk/free/vehicle-lock/config) goes through them all.
+Everything is in `shared/config.lua`, with a note beside each setting. You can change the key and the commands, make the key need a double tap, and set the lock sound menu to dark or light. The [config page](https://docs.c7scripts.co.uk/free/vehicle-lock/config) goes through them all.
 
 ## Help
 

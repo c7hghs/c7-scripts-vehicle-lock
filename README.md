@@ -9,7 +9,7 @@
   <a href="https://store.c7scripts.co.uk">More scripts</a>
 </p>
 
-<!-- Drag vehicle-lock-demo-intro.mp4 in here on GitHub, then delete this line -->
+https://github.com/user-attachments/assets/f2263f3c-e5ee-4143-81ea-ca113aa48da2
 
 # Vehicle Lock
 

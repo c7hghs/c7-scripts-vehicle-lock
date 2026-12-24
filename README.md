@@ -48,7 +48,7 @@ Server owners can add their own sounds, or turn them off.
 
 ## Install
 
-You need OneSync turned on. [C7 Core](https://docs.c7scripts.co.uk/core/c7-core) and [ox_target](https://github.com/overextended/ox_target) are optional.
+You need OneSync turned on. [ox_target](https://github.com/overextended/ox_target) is optional.
 
 1. Download `c7-scripts-vehicle-lock-v1.0.0.zip` from [Releases](../../releases/latest).
 2. Unzip it and put `c7-scripts-vehicle-lock` in your resources folder. Don't rename it.

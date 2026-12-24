@@ -27,7 +27,7 @@ It replaces vMenu's door lock. No framework or database is needed.
 | Locks by itself | Get out, walk away, and it locks. It waits while someone else is driving. |
 | Shared keys | Give a friend a key so they can lock, unlock and get in. |
 | ox_target options | Add Lock and Remove Lock on the driver's door, Give Key and Take Key on players. Optional. |
-| Survives crashes and restarts | If a player crashes, their lock waits 5 minutes for them. Restarting the script doesn't lose any locks. |
+| Survives crashes and restarts | If a player crashes, their lock waits 5 minutes for them. Restarting the script doesn't lose any locks. Restarting the whole server clears them. |
 | Checked on the server | Players can't lock, unlock or claim a vehicle that isn't theirs. |
 
 ## Lock sounds
@@ -36,7 +36,7 @@ It replaces vMenu's door lock. No framework or database is needed.
 
 Type `/locksound` to pick how your vehicle sounds when it locks. There are 12 recorded sounds, or you can use the vehicle's own horn.
 
-Everyone nearby hears it, and it comes from the vehicle:
+Everyone nearby hears it, and it comes from the vehicle. With the recorded sounds:
 
 - It gets quieter and duller with distance.
 - Walls muffle it.

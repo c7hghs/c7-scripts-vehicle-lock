@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/f2263f3c-e5ee-4143-81ea-ca113aa48da2
 
 A free, standalone vehicle lock for FiveM. Lock your vehicle and it stays locked until you unlock it, remove the lock, leave the server, or the vehicle is gone.
 
-It replaces vMenu's door lock. No framework or database is needed.
+No framework or database is needed.
 
 ## What it does
 

@@ -1,0 +1,18 @@
+Lock sounds
+
+These sounds are cut from recordings on freesound.org, with the background noise removed.
+Their authors released them under Creative Commons 0 (public domain).
+https://creativecommons.org/publicdomain/zero/1.0/
+
+chirp_lock.ogg, chirp_unlock.ogg: https://freesound.org/s/396448/
+quickchirp_lock.ogg, quickchirp_unlock.ogg: https://freesound.org/s/91358/
+lowbeep_lock.ogg, lowbeep_unlock.ogg: https://freesound.org/s/433590/
+alarm_lock.ogg, alarm_unlock.ogg: https://freesound.org/s/396137/
+toot_lock.ogg, toot_unlock.ogg: https://freesound.org/s/830110/
+vantoot_lock.ogg, vantoot_unlock.ogg: https://freesound.org/s/873239/
+van_lock.ogg, van_unlock.ogg: https://freesound.org/s/819008/
+suv_lock.ogg, suv_unlock.ogg: https://freesound.org/s/827296/
+doors_lock.ogg, doors_unlock.ogg: https://freesound.org/s/581226/
+heavy_lock.ogg, heavy_unlock.ogg: https://freesound.org/s/766757/
+clunkbeep_lock.ogg, clunkbeep_unlock.ogg: https://freesound.org/s/68142/
+click_lock.ogg, click_unlock.ogg: https://freesound.org/s/766218/
